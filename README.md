@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/makilab-banner.png" alt="MakiLab" width="100%">
+</p>
+
 # VClaim Simulation
 
 Simulator **BPJS Kesehatan VClaim 2.0** (Web UI + Mock REST API terenkripsi) yang *plug & play* untuk praktikum **Rekam Medis dan Informasi Kesehatan (RMIK)**, pengujian bridging **SIMGOS**, **SIMRS Khanza**, dan **mLITE**.
