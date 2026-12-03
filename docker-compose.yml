@@ -1,0 +1,11 @@
+services:
+  vclaim-simulation:
+    build: .
+    container_name: vclaim-simulation
+    ports:
+      - "8090:80"
+    volumes:
+      - ./data:/var/www/html/data
+      # Uncomment below after copying .env.example to .env
+      # - ./.env:/var/www/html/.env:ro
+    restart: unless-stopped

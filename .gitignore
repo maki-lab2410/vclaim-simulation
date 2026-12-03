@@ -1,0 +1,13 @@
+# Secrets & local config
+.env
+*.conf.local
+
+# Runtime data & uploaded logos
+data/
+store.json
+vclaim_logo.*
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db

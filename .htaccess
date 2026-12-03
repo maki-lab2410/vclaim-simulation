@@ -1,0 +1,18 @@
+Options -Indexes
+
+# Block direct access to internal PHP libraries, data store, and env files
+<FilesMatch "^(\.env|store\.json)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^lib/ - [F,L]
+    RewriteRule ^data/ - [F,L]
+    RewriteRule ^deploy/ - [F,L]
+
+    # Route all /api/vclaim/* requests to api/vclaim/index.php
+    RewriteCond %{REQUEST_URI} /api/vclaim/
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^api/vclaim/(.*)$ api/vclaim/index.php [QSA,L]
+</IfModule>
